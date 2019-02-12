@@ -7,9 +7,13 @@ First install the dependencies needed to build
 Compile (takes a while!)
 
 ``wget https://www.python.org/ftp/python/3.7.0/Python-3.7.0.tar.xz``
+
 ``tar xf Python-3.7.0.tar.xz``
+
 ``cd Python-3.7.0``
+
 ``./configure --prefix=/usr/local/opt/python-3.7.0``
+
 ``make -j 4``
 
 Install
